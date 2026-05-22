@@ -1,0 +1,26 @@
+# Arduino / Teensyduino build artifacts
+*.hex
+*.elf
+*.bin
+*.o
+*.d
+*.lst
+*.map
+build/
+.build/
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
