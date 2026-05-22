@@ -66,7 +66,18 @@ void setup() {
 }
 ```
 
-See [`examples/BasicReadWrite`](examples/BasicReadWrite) for the full sketch.
+See [`examples/BasicReadWrite`](examples/BasicReadWrite) for the simple
+sketch, or [`examples/Diagnostics`](examples/Diagnostics) for the
+interactive verification harness referenced in [TESTING.md](TESTING.md).
+
+## Testing
+
+[TESTING.md](TESTING.md) is the procedural verification document — what
+to check before applying power, what to expect at each bring-up phase,
+how to capture clean logic-analyzer traces, and a troubleshooting matrix
+mapping symptoms to likely causes. It pairs with the `Diagnostics.ino`
+sketch, which provides interactive single-letter commands for each
+phase.
 
 ## Open questions / things that need verification
 
